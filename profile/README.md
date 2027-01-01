@@ -1,7 +1,6 @@
+[![LumeQR - Custom QR Codes and Interactive Mobile Landing Pages](https://raw.githubusercontent.com/LumeQR/.github/main/profile/lumeqr-banner-v3.png)](https://lumeqr.com)
 
 # LumeQR
-
-**More than a QR code. Connect the physical world to digital experiences.**
 
 LumeQR is a no-code platform for creating custom QR codes and interactive mobile landing pages. Build, publish, and update your content with ease.
 
